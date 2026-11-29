@@ -1,50 +1,15 @@
 {
   "username": "Prasadhol2001",
-  "updated_at": "2026-11-28T15:30:55.979557+00:00",
-  "total_contributions": 318,
-  "current_streak": 129,
-  "longest_streak": 129,
+  "updated_at": "2026-11-29T15:33:03.074135+00:00",
+  "total_contributions": 320,
+  "current_streak": 130,
+  "longest_streak": 130,
   "best_day": {
     "date": "2026-07-23",
     "count": 23
   },
-  "days_count": 371,
+  "days_count": 365,
   "days": [
-    {
-      "date": "2025-11-23",
-      "level": 0,
-      "count": 0
-    },
-    {
-      "date": "2025-11-24",
-      "level": 0,
-      "count": 0
-    },
-    {
-      "date": "2025-11-25",
-      "level": 0,
-      "count": 0
-    },
-    {
-      "date": "2025-11-26",
-      "level": 0,
-      "count": 0
-    },
-    {
-      "date": "2025-11-27",
-      "level": 0,
-      "count": 0
-    },
-    {
-      "date": "2025-11-28",
-      "level": 0,
-      "count": 0
-    },
-    {
-      "date": "2025-11-29",
-      "level": 0,
-      "count": 0
-    },
     {
       "date": "2025-11-30",
       "level": 0,
@@ -1862,6 +1827,11 @@
     },
     {
       "date": "2026-11-28",
+      "level": 2,
+      "count": 2
+    },
+    {
+      "date": "2026-11-29",
       "level": 1,
       "count": 1
     }
